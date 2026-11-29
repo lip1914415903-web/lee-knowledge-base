@@ -180,6 +180,22 @@ function assets(){
   const d=el('details');d.append(el('summary',a.title||'未命名作品'),el('small',[a.category,a.stage,a.date].filter(Boolean).join(' · ')));
   line(d,'内容',a.attempt||a.content);line(d,'反馈',a.feedback||'未记录');line(d,'改进',a.revision||'未记录');
   if(a.link && /^https:\/\//i.test(a.link)){const x=el('a','查看作品链接');x.href=a.link;x.target='_blank';x.rel='noopener noreferrer';d.append(x)}
+  if(a.category==='公开作品'||a.category==='外部价值验证'){
+   const panel=el('div');panel.className='rule';
+   const statusLabel=el('label','更新作品状态');statusLabel.className='field';
+   const select=el('select');
+   for(const v of ['私人草稿','可公开初稿','已发布','收到外部反馈','已有真实付费验证']){const o=el('option',v);o.value=v;select.append(o)}
+   select.value=a.stage||'私人草稿';statusLabel.append(select);
+   const linkLabel=el('label','作品链接（可选）');linkLabel.className='field';const input=el('input');input.type='url';input.placeholder='https://';input.value=a.link||'';linkLabel.append(input);
+   const btn=el('button','保存更新');btn.className='primary';
+   const msg=el('span');msg.setAttribute('role','status');
+   btn.onclick=()=>{
+    const value=input.value.trim();if(value&&!/^https:\/\//i.test(value)){msg.textContent='请使用https://地址或留空。';return}
+    const ok=save(s=>{const i=s.assets.findIndex(x=>(a.id?x.id===a.id:x.title===a.title&&x.date===a.date&&x.content===a.content&&x.category===a.category));if(i<0)throw Error('记录找不到');s.assets[i]={...s.assets[i],stage:select.value,link:value,updatedAt:new Date().toISOString()}},'assetMessage');
+    msg.textContent=ok?'状态已保存；已记录的外部反馈仍需自己核实。':'保存失败';if(ok)assets();
+   };
+   panel.append(statusLabel,linkLabel,btn,msg);d.append(panel);
+  }
   box.append(d)
  }
 }
@@ -187,7 +203,7 @@ $('addAsset').onclick=()=>{
  const title=$('assetTitle').value.trim(),content=$('assetContent').value.trim(),link=$('assetLink').value.trim();
  if(!title||!content){$('assetMessage').textContent='请填写标题和内容。';return}
  if(link&&!/^https:\/\//i.test(link)){$('assetMessage').textContent='链接仅支持https://地址，或留空。';return}
- if(save(s=>s.assets.push({title,content,date:today,category:$('category').value,stage:$('assetStage').value,link,feedback:$('assetFeedback').value,revision:$('assetRevision').value}),'assetMessage')){
+ if(save(s=>s.assets.push({id:'asset:'+Date.now()+'_'+Math.random().toString(36).slice(2,8),title,content,date:today,category:$('category').value,stage:$('assetStage').value,link,feedback:$('assetFeedback').value,revision:$('assetRevision').value}),'assetMessage')){
   for(const k of ['assetTitle','assetContent','assetFeedback','assetRevision','assetLink'])$(k).value='';
   $('assetStage').value='私人草稿';$('assetMessage').textContent='保存成功；不会自动发布。';assets()
  }
