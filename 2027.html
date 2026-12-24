@@ -1,44 +1,45 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 · 三十岁，做出第一件作品｜Lee</title>
+<title>2027 · 30 岁，开始经营自己｜Lee</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#203830;font:16px/1.8 system-ui,"PingFang SC",sans-serif}main{max-width:900px;margin:auto;padding:24px 20px 80px}nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;font-size:14px;margin-bottom:24px}a{color:#21594a;text-underline-offset:4px}nav a{text-decoration:none}header,section,article{padding:clamp(20px,4vw,38px);border-radius:21px;background:white;margin-bottom:18px;border:1px solid #e2e6dd}header{color:#fffdf4;background:#183f35}h1,h2,h3{line-height:1.4;margin:10px 0}h1{font-size:clamp(26px,5vw,40px);font-family:serif}h2{font-size:23px}p{margin:10px 0 15px}small,.muted{font-size:13px;color:#536960}header small,header a{color:#ffe3b2}header .row{gap:22px}button,select,textarea{font:inherit;color:inherit;border:1px solid #c4d3c9;border-radius:10px;background:white;padding:9px 13px;max-width:100%}button,select,summary{cursor:pointer}button:hover{border-color:#155846}button.go{background:#195542;color:white}select,textarea,progress{width:100%}progress{accent-color:#22745a;height:10px}textarea{display:block;margin:8px 0 13px;resize:vertical}aside{background:#f1f5ef;border-radius:13px;padding:16px;margin:14px 0}summary{font-weight:600;padding:12px 0}details{border-top:1px solid #e2e6dd}label{font-weight:600}#letter{font:17px/2.05 Georgia,"Songti SC","Noto Serif CJK SC",serif;background:#fffcf4}#letter p{margin:1.15em auto}#letter small{color:#945033;letter-spacing:2px}.gr{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gr div{border-top:1px solid #dde3d8;padding-top:14px}.gr b{color:#93502d}#notice{display:block;min-height:24px;color:#86421b}#answer{border-left:3px solid #ac703e;padding-left:14px}#weeks{margin-top:10px}#weeks button{text-align:left;width:100%;margin-bottom:7px;font-size:15px}section,article{scroll-margin-top:12px}#save{margin-left:auto}@media(max-width:580px){main{padding:16px 12px}nav{gap:6px}.gr{grid-template-columns:1fr}.row{gap:9px}button{font-size:14px}header .row{gap:14px}}@media print{nav,button,header,.row,section,footer{display:none}#letter{border:none;background:white;padding:0}}
 </style>
 <main><nav><a href="./">← 个人知识库</a><div class="row"><a href="#plan">全年</a><a href="#today">90 天</a><a href="#letter">给自己的信</a></div></nav>
-<header><small>LEE　/　2027 开年计划</small><h1>三十岁，做出第一件作品</h1>用 90 天做一个千川只读诊断助手，让 3 个人在没有我讲解的情况下，独立用它查清一次投放异常。<p class="row"><a href="#today">开始第一季度练习 ↓</a><a href="#letter">先读开年信 ↘</a></p></header>
-<section id="today"><div class="row" style="justify-content:space-between"><b>第一季度 · AI 千川智投助手</b><small id="count"></small></div><progress max="13" value="0" aria-label="已完成周任务"></progress>
+<header><small>LEE　/　2027 开年计划</small><h1>30 岁，开始经营自己</h1>先看清自己的时间花在哪儿，再决定要练什么、做什么。每周一次小尝试，给自己留出改主意的余地。<p class="row"><a href="#today">开始第一季度练习 ↓</a><a href="#letter">先读开年信 ↘</a></p></header>
+<section id="today"><div class="row" style="justify-content:space-between"><b id="track">第一季度 · 我的 13 周尝试</b><small id="count"></small></div><progress max="13" value="0" aria-label="已完成周任务"></progress>
 <label for="pick" class="muted">从第一个未完成的任务接着做，也可以自己选周次</label><select id="pick"></select>
 <h2 id="question"></h2><small id="time"></small><p id="how"></p><aside><b>这一周，留下这一件东西</b><div id="output"></div></aside>
-<div id="example"><b>第一题 · 模拟直播间</b><p>晚上 20 点，追投消耗由上一小时的 600 元降至 0 元。主持人没换，在线人数基本稳定。你先查哪一项？在下方写下判断，再揭开补充数据。</p><details id="answer"><summary>看补充数据与参考判断</summary><p>这笔追投的预算为 2,000 元，累计已用 2,000 元，剩余 0 元，账户仍有余额。先核对这笔追投的预算和状态。账户有钱，不代表这笔追投还能继续花。</p><p>我的规则：若该笔预算已耗尽，先标记预算限制。仅凭零消耗，不能判断素材衰退，也不能直接建议加钱。若剩余预算大于零，就检查计划状态、时段和数据延迟。是否追加预算，另看目标、边际投产和授权。</p></details></div>
-<label for="note">我的判断与作品记录</label><textarea rows="5" id="note" placeholder="我观察到……&#10;我会先查……如果……我就改变判断。&#10;本周交付物或测试结果……"></textarea>
+<div id="personal"><aside>比如，昨晚回家后，我花了半小时收藏 AI 教程，一篇也没打开。这周三我想少收藏半小时，骑车绕一段喜欢的路。回来看看，心情有什么不同。</aside></div><div hidden id="example"><b>第一题 · 模拟直播间</b><p>晚上 20 点，追投消耗由上一小时的 600 元降至 0 元。主持人没换，在线人数基本稳定。你先查哪一项？在下方写下判断，再揭开补充数据。</p><details id="answer"><summary>看补充数据与参考判断</summary><p>这笔追投的预算为 2,000 元，累计已用 2,000 元，剩余 0 元，账户仍有余额。先核对这笔追投的预算和状态。账户有钱，不代表这笔追投还能继续花。</p><p>我的规则：若该笔预算已耗尽，先标记预算限制。仅凭零消耗，不能判断素材衰退，也不能直接建议加钱。若剩余预算大于零，就检查计划状态、时段和数据延迟。是否追加预算，另看目标、边际投产和授权。</p></details></div>
+<label for="note">给自己留几句话</label><textarea rows="5" id="note" placeholder="昨天我把半小时花在了……&#10;我更想用它来……&#10;我打算在……试一次。"></textarea>
 <div class="row"><button class="go" id="done"></button><button id="next">下一项 →</button><button id="save">保存草稿</button></div><small id="notice" role="status"></small>
-<small>公开站点。这里只记录模拟或脱敏内容，勿填密钥、账户和个人信息。草稿和完成状态只存在本机当前浏览器，不跨设备同步。换设备前请导出。</small>
+<small>公开站点。请勿填写敏感内容，勿填密钥、账户和个人信息。草稿和完成状态只存在本机当前浏览器，不跨设备同步。换设备前请导出。</small>
 <details><summary>查看 13 周任务与备份</summary><div id="weeks"></div><div class="row"><button id="backup">导出进度 JSON</button><button id="restore">导入进度</button><input type="file" hidden id="file" accept=".json"></div><small>导入会合并完成状态，保留本机已有的非空笔记。</small></details>
 </section>
-<section id="plan"><small>2027　/　每季一次取舍</small><h2>让别人试用，再决定下一步</h2>
-<div class="gr"><div><b>01 — 03 月 · 做出来</b><p>1 月 30 日跑通读表，3 月 1 日跑通诊断，3 月 16 日完成盲测复盘，3 月 31 日交付给三个人试用。先只读，全程不替用户调账户。</p></div>
-<div><b>04 — 06 月 · 看复用</b><p>连续四周记录谁主动回来用，和纯人工相比省了几分钟，错了几次。没人回来就约谈原因，先删掉一个低价值功能。</p></div>
-<div><b>07 — 09 月 · 试着定价</b><p>用自有或获授权的素材，向有同类问题的人展示一次服务和报价。记录愿意付费的具体结果或拒绝理由。若投放方向需求弱，小范围验证评论洞察工具。</p></div>
-<div><b>10 — 12 月 · 做一次经营决定</b><p>把收入、时间、模型费用和复用情况放在一张表上。写一页明年继续、调整或停止的理由。经营分析系统先留作候选，不同时开三个项目。</p></div></div>
-<h3>四项能力，共用一件作品</h3>
-<p><b>商业判断</b>　每周先写自己的判断，再看 AI 答案。<br><b>AI 实践</b>　按需学 Python、SQL、API、版本管理和部署，能改一条规则，也能退回上一个版本。<br><b>真实经营</b>　让使用者自己上手，记录耗时和错误。<br><b>个人表达</b>　每两周写一篇脱敏案例，讲清一次误判如何被纠正。可以先不发布。</p>
-<details open><summary>一天怎么安排，忙起来怎么办？</summary><p>精力充足时，产品实践 60 分钟、英语 20 分钟、运动 30 分钟、阅读 20 分钟。每周两次用 90 秒讲清本周为什么这样做，替换当天部分阅读。产品练习可以直接当作 365 的当日作业。</p><p>忙时只用 10 分钟记一个误判和明天的第一步。累了就休息，不补打卡。周日只问三句：谁用过？哪里判断错了？下周删掉什么？</p></details>
+<section id="plan"><small>2027　/　Still learning. Still growing.</small><h2>这一年，给自己多一点选择</h2>
+<div class="gr"><div><b>1 — 3 月 · 看看自己怎么过一天</b><p>先找回一段能自己做主的时间，再看看别人经常请你帮什么忙。从中选一个好奇的问题，试着写出来、讲出来或做出来。</p></div>
+<div><b>4 — 6 月 · 把一件事练深</b><p>选一个方向，每月做一次小尝试。比如问三个人为什么换被子，写下他们的原话。月底再看，自己原来的判断对了几次？</p></div>
+<div><b>7 — 9 月 · 让别人试试</b><p>把一次经验整理成文章、视频或工具，交给三个愿意给反馈的人。看看他们会不会主动再用、再问或推荐给别人。想试独立收入时，再谈一次报价。</p></div>
+<div><b>10 — 12 月 · 留下自己的选择</b><p>挑三件想保留的成果，算算各花了多少时间、钱和精力，换回哪些能力、收入或关系。给明年写一份继续做和不再做的清单。</p></div></div>
+<h3>按需要选，不用每天做全套</h3>
+<p>精力好时，把一段完整时间留给最想做的事。想练表达，就用 90 秒说清今天的一个判断。想练英语，就用三句话讲同一件事。想用 AI，就让它挑一个漏洞，自己查证。累的时候可以散步、睡觉，不用补课。</p>
+<details><summary>可选项目 · AI 千川智投助手与原进度</summary><p>如果你确定想把投放经验做成工具，再进入原来的 90 天路线。两个方向独立记录，任选其一即可。</p><a href="2027.html?project=ads#today">打开千川项目和旧笔记 →</a></details>
 <div class="row"><a href="training.html#today">365 今日训练</a><a href="english.html">英语</a><a href="growth.html#speech">辩论</a><a href="writing.html">写作</a></div></section>
 <article id="letter"><small>2027 年 1 月 1 日　·　上海</small><h2>写给三十岁的自己</h2>
 <p>Lee，新年好。</p>
 <p>去年十二月，我读到一条关于 AI 的预测。有人说，明年的变化，感觉上会有今年的十倍。我当时的第一个念头是，我还来得及吗？</p>
 <p>今天是他说的那个“明年”了。</p>
-<p>我决定先给自己二十分钟，写清楚一件我真的懂的事。比如，晚上八点，一笔追投突然花不出去，我会先去看什么。</p>
-<p>这件事小得有点不像三十岁的志向。可几年前的我也许要花半个晚上才能找到原因。今天我知道先翻哪一页，知道哪些数字看起来很像，意思却差得很远。过去几年的时间，有一部分就藏在这几秒钟里。</p>
-<p>今年，我想试试能不能把这几秒钟教给一个工具。等有一天，一个刚接手业务的人独自值晚班，屏幕上的数字突然变了，他知道从哪儿查，能少慌一会儿。那天我就有了一件很想拿给自己看的作品。</p>
-<p>我还想给自己留一个小小的权利。假如三个月以后，三个人都试过，却没有谁愿意再打开它，我可以承认这次选错了。我会去问原因，把学到的东西带走，重新选一次。三十岁了，我想练习承担选择的后果，也练习允许自己改主意。</p>
+<p>我想先弄清楚一个问题。如果明天忽然多出一个小时，没人来催，也不用向谁汇报，我会把它花在哪儿？</p>
+<p>去年我给自己排过一张从早晨五点到夜里十二点的时间表。现在看，里面有英语、有跑步、有读书，连思考都分到了一个钟头。唯独没给自己留一句，今天过得怎么样？</p>
+<p>三十岁，我想学着经营自己。先知道什么时候我最有精神，什么事情做完还想再做一次，什么事情虽然做得不错，其实已经不想再接了。承认最后这一点，可能比学会一个新工具更难。</p>
+<p>我依然想做出些东西。也许是把一个顾客为什么犹豫讲明白，也许是写出一篇别人愿意读完的文章，也许真有一天，我会做一个工具，让值晚班的人少慌一会儿。现在我还不知道选哪条路。先试一次，再凭亲身感受做决定。</p>
 <p>还有，别把每个晚上都提前分配完。哪天骑车回家，觉得风吹得舒服，就绕一点路。喜欢一句诗，先在心里念两遍。等到周末，再想它能不能写进文案里。</p>
 <p>到今年最后一天，我想知道，谁因为我做的东西，过了一个稍微轻松一点的晚上。</p><p>我希望那里面也有我。</p>
 <p style="text-align:right">三十岁的 Lee</p></article>
 <footer class="row"><a href="#today">回到本周任务 ↑</a><a href="./">返回知识库</a><button onclick="window.print()">打印开年信</button></footer></main>
 <script>
-const weeks=[["1.1 — 1.7","定义一次误判","20 分钟","晚间追投消耗低，先查什么？","写一条判断规则，列出能推翻它的证据。","先独立写，再对照下方模拟案例。把现象、第一步核查、不能下的结论分别写清。"],["1.8 — 1.14","做一张模拟数据表","45 分钟","哪些字段缺了，助手必须先追问？","一份含 10 条模拟记录的 CSV。","用时段、直播间、追投预算、剩余额度、消耗、成交金额建表。故意留空一格，另设一个真零值。"],["1.15 — 1.21","读懂第一份数据","60 分钟","能分清零消耗和缺数据吗？","一个能读取 CSV、标注缺失值的脚本。","用 Python 读取表格，按直播间汇总。手算两行做核对。能解释并修改一条规则再过关。"],["1.22 — 1.28","跑通第一版诊断","60 分钟","别人能看懂系统为什么提醒吗？","一页可以导入模拟表的本地原型。","先写预算耗尽、数据缺失、消耗异常三条规则。每次输出证据、待确认项和下一步。"],["1.29 — 2.4","锁定第 30 天版本","45 分钟","换一张表还能用吗？","1 月 30 日前留一份可运行版本和说明。","换掉列顺序、删一列、加入重复行。记录哪里会报错，2 月初再修复，保留第一版。"],["2.5 — 2.11","算清投入和回报","30 分钟","汇总投产该怎么算？","一组有手算答案的测试数据。","用 SQL 或表格按日期分组，核对总成交额除以总消耗。零消耗单独标记，不对各场投产取简单平均。"],["2.12 — 2.18","让 AI 解释证据","60 分钟","能让模型承认信息不足吗？","三张诊断卡及预期答案。","先用模拟结果测试提示词。限定只引用输入字段，区分事实、推测和建议。接 API 时密钥留在服务端。"],["2.19 — 2.25","串起只读流程","60 分钟","中间一步失败了怎么办？","从文件到诊断卡的一键演示。","把读表、校验、计算、解释串起来。断开模型时保留规则结论，异常时停止并提示原因。"],["2.26 — 3.4","检查第 60 天版本","45 分钟","最危险的错误是哪一个？","3 月 1 日前完成一次端到端演示。","测试数据延迟、预算耗尽、计划暂停三种情况。要求证据不足时不建议调价，全程不操作账户。"],["3.5 — 3.11","做一次盲测","60 分钟","助手比我的人工判断多看到了什么？","一张 10 例对照表。","用未参加调试的模拟或获授权的脱敏案例。先独立判断再看输出，逐例标对、误报、漏报与耗时。"],["3.12 — 3.18","修正最贵的错误","45 分钟","如果采纳错误建议，代价是什么？","3 月 16 日前写完误判复盘。","按损失风险排序，修一条规则，重跑旧样本。准备一份不带答案的体验任务和一份模拟表。"],["3.19 — 3.25","把鼠标交出去","每人 15 分钟","第一次用的人能独立走完吗？","三位体验者的匿名观察记录。","请三个人各自导入表格并解释异常。先别教，记下第一次卡住的位置、用时，以及不信任哪句话。"],["3.26 — 3.31","交付与取舍","60 分钟","有人愿意下周再用吗？","演示、三份反馈和一页继续或停止的决定。","修复最常见的卡点，再邀体验者试一次。写清哪些证据支持继续、缩小范围或停下。"]];
-const el=id=>document.getElementById(id),key='lee.project.2027.v1',empty=()=>weeks.map(()=>({note:'',done:false}));
+const ads=new URLSearchParams(location.search).get('project')==='ads';
+const weeks=ads?[["1.1 — 1.7","定义一次误判","20 分钟","晚间追投消耗低，先查什么？","写一条判断规则，列出能推翻它的证据。","先独立写，再对照下方模拟案例。把现象、第一步核查、不能下的结论分别写清。"],["1.8 — 1.14","做一张模拟数据表","45 分钟","哪些字段缺了，助手必须先追问？","一份含 10 条模拟记录的 CSV。","用时段、直播间、追投预算、剩余额度、消耗、成交金额建表。故意留空一格，另设一个真零值。"],["1.15 — 1.21","读懂第一份数据","60 分钟","能分清零消耗和缺数据吗？","一个能读取 CSV、标注缺失值的脚本。","用 Python 读取表格，按直播间汇总。手算两行做核对。能解释并修改一条规则再过关。"],["1.22 — 1.28","跑通第一版诊断","60 分钟","别人能看懂系统为什么提醒吗？","一页可以导入模拟表的本地原型。","先写预算耗尽、数据缺失、消耗异常三条规则。每次输出证据、待确认项和下一步。"],["1.29 — 2.4","锁定第 30 天版本","45 分钟","换一张表还能用吗？","1 月 30 日前留一份可运行版本和说明。","换掉列顺序、删一列、加入重复行。记录哪里会报错，2 月初再修复，保留第一版。"],["2.5 — 2.11","算清投入和回报","30 分钟","汇总投产该怎么算？","一组有手算答案的测试数据。","用 SQL 或表格按日期分组，核对总成交额除以总消耗。零消耗单独标记，不对各场投产取简单平均。"],["2.12 — 2.18","让 AI 解释证据","60 分钟","能让模型承认信息不足吗？","三张诊断卡及预期答案。","先用模拟结果测试提示词。限定只引用输入字段，区分事实、推测和建议。接 API 时密钥留在服务端。"],["2.19 — 2.25","串起只读流程","60 分钟","中间一步失败了怎么办？","从文件到诊断卡的一键演示。","把读表、校验、计算、解释串起来。断开模型时保留规则结论，异常时停止并提示原因。"],["2.26 — 3.4","检查第 60 天版本","45 分钟","最危险的错误是哪一个？","3 月 1 日前完成一次端到端演示。","测试数据延迟、预算耗尽、计划暂停三种情况。要求证据不足时不建议调价，全程不操作账户。"],["3.5 — 3.11","做一次盲测","60 分钟","助手比我的人工判断多看到了什么？","一张 10 例对照表。","用未参加调试的模拟或获授权的脱敏案例。先独立判断再看输出，逐例标对、误报、漏报与耗时。"],["3.12 — 3.18","修正最贵的错误","45 分钟","如果采纳错误建议，代价是什么？","3 月 16 日前写完误判复盘。","按损失风险排序，修一条规则，重跑旧样本。准备一份不带答案的体验任务和一份模拟表。"],["3.19 — 3.25","把鼠标交出去","每人 15 分钟","第一次用的人能独立走完吗？","三位体验者的匿名观察记录。","请三个人各自导入表格并解释异常。先别教，记下第一次卡住的位置、用时，以及不信任哪句话。"],["3.26 — 3.31","交付与取舍","60 分钟","有人愿意下周再用吗？","演示、三份反馈和一页继续或停止的决定。","修复最常见的卡点，再邀体验者试一次。写清哪些证据支持继续、缩小范围或停下。"]]:[["1.1 — 1.7","把一个晚上还给自己","10 分钟","如果能拿回昨天的半小时，你想怎么用？","三句话：昨天花在哪儿、想换成什么、哪天试一次。","从昨天到家那一刻往后想。挑一件做完却觉得不值的事，试着缩短或取消一次。如果昨天过得很好，就挑一件想保留的事。"],["1.8 — 1.14","找出精力最好的时段","5 分钟","哪段时间做难事最轻松？","一个准备留给自己的时间段。","选三天，在午饭前和下班时各给精力打一次分。回看高分时在做什么，下周用其中一次好时段做自己想做的事。"],["1.15 — 1.21","删掉一个应该","10 分钟","哪件事只是因为别人都在学？","一件暂停两周的事和回看日期。","写下最近想学的三样东西。假如没人知道你学过，最想继续哪一样？先给它留一次机会。"],["1.22 — 1.28","盘点已经会的事","15 分钟","过去一个月，别人来找你帮过什么忙？","一张写有具体例子的能力清单。","找三个别人向你请教的时刻。每个只写一句：对方卡在哪里，我做了什么，后来有什么变化。"],["1.29 — 2.4","选一个愿意深挖的问题","15 分钟","哪件事没有人催，你还想多琢磨一会儿？","一个愿意探索四周的问题。","翻看前四周笔记。可以从写作、用户观察、英语、AI 工具或生活兴趣里选一个，说明为什么值得花时间。"],["2.5 — 2.11","听一次真实经历","20 分钟","别人上次碰到这件事时做了什么？","一段匿名记录，分开写原话和推测。","请一个有类似经历的人讲最近一次。先听经过，再问哪里最麻烦。也可从自己的实际体验写起。"],["2.12 — 2.18","独立做一次判断","15 分钟","我怎么知道自己可能想错了？","一个判断和一个能推翻它的例子。","先写自己的猜想，再让 AI 只提反例。找到其中一个可查证的点，亲自核实。"],["2.19 — 2.25","把经验讲清楚","15 分钟","第一次听的人能懂吗？","一段 90 秒录音或 200 字短文。","挑一个细节，按发生了什么、我怎么想、后来怎样讲一遍。删掉行话，留一个具体例子。"],["2.26 — 3.4","试一次 AI 协作","20 分钟","哪一步交给 AI 真能帮到我？","一份修改前后对照。","让 AI 用三句话整理上周的讲述。圈出它漏掉或猜错的地方，留下你自己的版本。"],["3.5 — 3.11","做一个能给人看的版本","30 分钟","我想让谁看完之后做什么？","一篇文章、一段视频、一张清单或一个小工具，任选其一。","只选一种形式。比如把“怎么听懂顾客说太热了”写成三条追问。讲得清楚就收手。"],["3.12 — 3.18","听一个人的反馈","15 分钟","对方看完后记住了什么？","一句真实反馈。","找一位愿意体验的人，不解释背景，请他讲讲最有用和最没看懂的地方。对方不方便时，隔两天自己重读并标注为自评。"],["3.19 — 3.25","留下一次修改","20 分钟","哪个改动真的有帮助？","第一版和第二版，附一句修改理由。","只改一个最影响理解的地方。可以私下保存，不要求公开发布。"],["3.26 — 3.31","给三个月做一次决定","20 分钟","我想把接下来的时间花在哪里？","一张继续、暂停、尝试清单。","翻回第一周。那半小时后来怎么过了？回看精力、兴趣和反馈，决定接下来三个月只深入哪一件事。"]];
+const el=id=>document.getElementById(id),key=ads?'lee.project.2027.v1':'lee.self.2027.v1',empty=()=>weeks.map(()=>({note:'',done:false}));
 let data=empty(),i=0,locked=false;
 function valid(a){return Array.isArray(a)&&a.length===weeks.length&&a.every(x=>x&&typeof x.note==='string'&&typeof x.done==='boolean')}
 try{const raw=localStorage.getItem(key);if(raw){const a=JSON.parse(raw);if(!valid(a))throw Error();data=a}}catch{locked=true}
@@ -52,14 +53,15 @@ function refresh(){
  el('weeks').replaceChildren();el('pick').replaceChildren();
  weeks.forEach(([date,title],j)=>{const label=(data[j].done?'✓ ':'')+'第 '+(j+1)+' 周 · '+title;
  el('pick').add(new Option(label,j));const btn=document.createElement('button');btn.textContent=label+'　'+date;btn.onclick=()=>show(j,true);el('weeks').append(btn)});el('pick').value=i}
-function show(n,scroll=false){i=n;const [date,title,time,q,out,how]=weeks[i];el('question').textContent=q;el('time').textContent='2027 / '+date+'　·　首个练习 '+time;el('output').textContent=out;el('how').textContent=how;el('example').hidden=i!==0;el('note').value=data[i].note;el('notice').textContent=locked?'本机存储不可用或旧记录异常，请导出备份。':'';refresh();if(scroll)el('today').scrollIntoView()}
+function show(n,scroll=false){i=n;const [date,title,time,q,out,how]=weeks[i];el('question').textContent=q;el('time').textContent='2027 / '+date+'　·　首个练习 '+time;el('output').textContent=out;el('how').textContent=how;el('example').hidden=!ads||i!==0;el('personal').hidden=ads||i!==0;el('note').placeholder=ads?'我的判断、证据和交付物':i===0?'昨天我把半小时花在了……\n我更想用它来……\n我打算在……试一次。':'我试了什么？有什么发现？下次想改哪里？';el('note').value=data[i].note;el('notice').textContent=locked?'本机存储不可用或旧记录异常，请导出备份。':'';refresh();if(scroll)el('today').scrollIntoView()}
 el('pick').onchange=e=>show(+e.target.value);
 el('note').oninput=()=>{data[i].note=el('note').value;save()};
 el('save').onclick=el('note').oninput;
-el('done').onclick=()=>{if(!data[i].done&&!data[i].note.trim()){el('notice').textContent='先写下一句判断或交付物，再标记完成。';el('note').focus();return}data[i].done=!data[i].done;save();refresh()};
+el('done').onclick=()=>{if(!data[i].done&&!data[i].note.trim()){el('notice').textContent='先留一句记录，再标记完成。';el('note').focus();return}data[i].done=!data[i].done;save();refresh()};
 el('next').onclick=()=>{let n=data.findIndex((x,j)=>j>i&&!x.done);show(n<0?first():n,true)};
-el('backup').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({key,data},null,2)],{type:'application/json'}));a.download='Lee-2027.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+el('backup').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({key,data},null,2)],{type:'application/json'}));a.download=ads?'Lee-2027.json':'Lee-2027-self.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 el('restore').onclick=()=>el('file').click();
 el('file').onchange=async e=>{let file=e.target.files[0];if(!file)return;try{let a=JSON.parse(await file.text());if(a.key!==key||!valid(a.data))throw Error();data=data.map((d,j)=>({done:d.done||a.data[j].done,note:d.note.trim()?d.note:a.data[j].note}));show(first(),true);save()}catch{el('notice').textContent='文件格式不匹配，未导入。'}e.target.value=''};
+if(ads)el('track').innerHTML='千川智投助手 · <a href="2027.html#today">返回个人计划</a>';
 show(first());
 </script></html>
